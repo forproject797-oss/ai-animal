@@ -1,0 +1,7 @@
+{
+  "name": "AI Animal Identifier",
+  "description": "An application that uses AI to identify animals from images or a live camera feed, and provides detailed information about the identified species.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
